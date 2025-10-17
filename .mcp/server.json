@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.aryananuj/sql-optimizer-mcp-server",
+  "description": "AI-powered SQL Query Optimizer MCP Server with support for direct SQL and file-based optimization",
+  "title": "SQL Optimizer",
+  "websiteUrl": "https://github.com/aryananuj/SqlOptimizerMcpServer",
+  "repository": {
+    "url": "https://github.com/aryananuj/SqlOptimizerMcpServer",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "nuget",
+      "registryBaseUrl": "https://api.nuget.org/v3/index.json",
+      "identifier": "AryanAnuj.SqlOptimizerMcpServer",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "endpoint": "http://127.0.0.1:5000"
+      },
+      "environmentVariables": [
+        {
+          "name": "SQL_OPTIMIZATION_LEVEL",
+          "description": "SQL optimization level: basic, standard, or advanced",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "tool": "nuget-publisher",
+      "version": "1.0.0",
+      "build_info": {
+        "timestamp": "2025-10-16T00:00:00Z"
+      }
+    }
+  }
+}

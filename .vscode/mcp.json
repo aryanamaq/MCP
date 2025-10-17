@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "SqlOptimizerMcpServer": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "SampleMcpServer.csproj"
+      ]
+
+    }
+  }
+}
+

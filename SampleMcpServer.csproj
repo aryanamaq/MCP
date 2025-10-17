@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RuntimeIdentifiers>win-x64;win-arm64;osx-arm64;linux-x64;linux-arm64;linux-musl-x64</RuntimeIdentifiers>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Set up the NuGet package to be an MCP server -->
+    <PackAsTool>true</PackAsTool>
+    <PackageType>McpServer</PackageType>
+
+    <!-- Set up the MCP server to be a self-contained application that does not rely on a shared framework -->
+    <!-- <SelfContained>true</SelfContained>
+    <PublishSelfContained>true</PublishSelfContained> -->
+
+    <!-- Set up the MCP server to be a single file executable -->
+    <PublishSingleFile>false</PublishSingleFile>
+
+    <!-- Set recommended package metadata -->
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageId>AryanAnuj.SqlOptimizerMcpServer</PackageId>
+    <PackageVersion>1.0.0</PackageVersion>
+    <PackageTags>AI; MCP; SQL; Optimizer; Database; server; stdio</PackageTags>
+    <Description>An MCP server that optimizes SQL queries using AI-powered Flask API backend. Supports direct SQL input and file references.</Description>
+    <Authors>Aryan Anuj</Authors>
+    <Company>MAQSoftware</Company>
+    <Copyright>Copyright © 2025 Aryan Anuj</Copyright>
+    <PackageProjectUrl>https://github.com/aryananuj/SqlOptimizerMcpServer</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/aryananuj/SqlOptimizerMcpServer</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <!-- Include additional files for browsing the MCP server. -->
+  <ItemGroup>
+    <None Include=".mcp\server.json" Pack="true" PackagePath="/.mcp/" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.0-preview.6.25358.103" />
+    <PackageReference Include="ModelContextProtocol" Version="0.4.0-preview.1" />
+  </ItemGroup>
+
+
+
+</Project>
